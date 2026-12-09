@@ -1,0 +1,3 @@
+part01: hull patch
+part02: oxygen coil
+part03: nav crystal
